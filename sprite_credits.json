@@ -1,0 +1,929 @@
+{
+  "title": "Battle sprite credits for sprites taken from the Dropbox DS-style 64x64 Pokémon sprite collection",
+  "source": "Artist Credits List for DS-style 64x64 Pokémon Sprite Repository for Gen. VII+ (Google Sheets), List tab, 'Battle Sprite Credits' column",
+  "source_url": "https://docs.google.com/spreadsheets/d/1o6-4IIFnyZr2axewnPNGSk3tUEC5bfcb/",
+  "scope": "Only sprites copied from the Dropbox collection are listed. Each credit covers the sprite files in repo_folder and the same Pokémon's files in the top-level rrleft/rrright/rrleftgray/rrrightgray folders.",
+  "special_thanks": [
+    "The DS-style 64x64 Pokémon Sprite Resource by Chaos Rush",
+    "Gen VI: DS-Style 64x64 Pokemon Sprite Resource by MrDollSteak",
+    "Sugimori Palettes: The DS-style 64x64 Pokémon Sprite Resource by MrDollSteak",
+    "Smogon Sprite Project by Smogon Sprite Team"
+  ],
+  "artists": [
+    "Alxndre~◇",
+    "Axel_CodeInfinity",
+    "capylus",
+    "Cesare_Cbass",
+    "Chaos Rush",
+    "G.E.Z.",
+    "HM-A Technologies",
+    "Katten",
+    "KingOfThe-X-Roads",
+    "Lennybitao",
+    "leParagon",
+    "Lykeron",
+    "MrDollSteak",
+    "N-Kin",
+    "Red7246",
+    "SageDeoxys",
+    "Spook",
+    "thedarkdragon11",
+    "Vent",
+    "Webobo",
+    "Z-nogyroP",
+    "Zerudez"
+  ],
+  "sprites": [
+    {
+      "pokemon": "alcremie",
+      "repo_folder": "v2/alcremie",
+      "dropbox_file": "Generation VIII/869.png",
+      "credit_list_entry": "Alcremie (Vanilla Cream Strawberry)",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "annihilape",
+      "repo_folder": "v2/annihilape",
+      "dropbox_file": "Generation IX/979.png",
+      "credit_list_entry": "Annihilape",
+      "battle_sprite_credits": "Alxndre~◇ (front), leParagon (back, QC front)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "appletun-gmax",
+      "repo_folder": "v2/appletun-gmax",
+      "dropbox_file": "Gigantamax/841-Gmax.png",
+      "credit_list_entry": "Gigantamax Flapple",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png",
+      "note": "Uses the Dropbox Gigantamax/841-Gmax.png sprite, which the credit list names Gigantamax Flapple."
+    },
+    {
+      "pokemon": "araquanid",
+      "repo_folder": "v2/araquanid",
+      "dropbox_file": "Generation VII/752.png",
+      "credit_list_entry": "Araquanid",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "archaludon",
+      "repo_folder": "v2/archaludon",
+      "dropbox_file": "Generation IX/1018.png",
+      "credit_list_entry": "Archaludon",
+      "battle_sprite_credits": "Alxndre~◇ (front, QC back), Axel_CodeInfinity (back), leParagon (QC front)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "arctibax",
+      "repo_folder": "v2/arctibax",
+      "dropbox_file": "Generation IX/997.png",
+      "credit_list_entry": "Arctibax",
+      "battle_sprite_credits": "Z-nogryoP, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "arctovish",
+      "repo_folder": "v2/arctovish",
+      "dropbox_file": "Generation VIII/883.png",
+      "credit_list_entry": "Arctovish",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "armarouge",
+      "repo_folder": "v2/armarouge",
+      "dropbox_file": "Generation IX/936.png",
+      "credit_list_entry": "Armarouge",
+      "battle_sprite_credits": "leParagon (front, QC), Vent (back), Alxndre~◇ (QC back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "barbaracle-mega",
+      "repo_folder": "v2/barbaracle-mega",
+      "dropbox_file": "Mega Evolution/689-Mega.png",
+      "credit_list_entry": "Mega Barbaracle",
+      "battle_sprite_credits": "Lykeron (front, back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "basculegion",
+      "repo_folder": "v2/basculegion",
+      "dropbox_file": "Generation VIII/902.png",
+      "credit_list_entry": "Basculegion (Male)",
+      "battle_sprite_credits": "Alxndre~◇",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "basculegion-f",
+      "repo_folder": "v2/basculegion-f",
+      "dropbox_file": "Generation VIII/902-1.png",
+      "credit_list_entry": "Basculegion (Female)",
+      "battle_sprite_credits": "Alxndre~◇",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "bellibolt",
+      "repo_folder": "v2/bellibolt",
+      "dropbox_file": "Generation IX/939.png",
+      "credit_list_entry": "Bellibolt",
+      "battle_sprite_credits": "Z-nogyroP, leParagon (QC front)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "blacephalon",
+      "repo_folder": "v2/blacephalon",
+      "dropbox_file": "Generation VII/806.png",
+      "credit_list_entry": "Blacephalon",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "brambleghast",
+      "repo_folder": "v2/brambleghast",
+      "dropbox_file": "Generation IX/947.png",
+      "credit_list_entry": "Brambleghast",
+      "battle_sprite_credits": "KingOfThe-X-Roads (front), Z-nogryoP (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "bramblin",
+      "repo_folder": "v2/bramblin",
+      "dropbox_file": "Generation IX/946.png",
+      "credit_list_entry": "Bramblin",
+      "battle_sprite_credits": "KingOfThe-X-Roads (front), Z-nogryoP (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "buzzwole",
+      "repo_folder": "v2/buzzwole",
+      "dropbox_file": "Generation VII/794.png",
+      "credit_list_entry": "Buzzwole",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "centiskorch-gmax",
+      "repo_folder": "v2/centiskorch-gmax",
+      "dropbox_file": "Gigantamax/851-Gmax.png",
+      "credit_list_entry": "Gigantamax Centiskorch",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "ceruledge",
+      "repo_folder": "v2/ceruledge",
+      "dropbox_file": "Generation IX/937.png",
+      "credit_list_entry": "Ceruledge",
+      "battle_sprite_credits": "leParagon (front, QC), Alxndre~◇ (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "chesnaught-mega",
+      "repo_folder": "v2/chesnaught-mega",
+      "dropbox_file": "Mega Evolution/652-Mega.png",
+      "credit_list_entry": "Mega Chesnaught",
+      "battle_sprite_credits": "Axel_CodeInfinity (front), Alxndre~◇ (back, QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "chi-yu",
+      "repo_folder": "v2/chi-yu",
+      "dropbox_file": "Generation IX/1004.png",
+      "credit_list_entry": "Chi-Yu",
+      "battle_sprite_credits": "Z-nogyroP, Alxndre~◇, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "chimecho-mega",
+      "repo_folder": "v2/chimecho-mega",
+      "dropbox_file": "Mega Evolution/358-Mega.png",
+      "credit_list_entry": "Mega Chimecho",
+      "battle_sprite_credits": "Red7246 (front), Lykeron (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "clefable-mega",
+      "repo_folder": "v2/clefable-mega",
+      "dropbox_file": "Mega Evolution/036-Mega.png",
+      "credit_list_entry": "Mega Clefable",
+      "battle_sprite_credits": "Cesare_Cbass (front), leParagon (back, QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "coalossal-gmax",
+      "repo_folder": "v2/coalossal-gmax",
+      "dropbox_file": "Gigantamax/839-Gmax.png",
+      "credit_list_entry": "Gigantamax Coalossal",
+      "battle_sprite_credits": "Spook, leParagon (front), leParagon (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "copperajah-gmax",
+      "repo_folder": "v2/copperajah-gmax",
+      "dropbox_file": "Gigantamax/879-Gmax.png",
+      "credit_list_entry": "Gigantamax Copperajah",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "corsola-galar",
+      "repo_folder": "v2/corsola-galar",
+      "dropbox_file": "Galarian Forms/222-Galar.png",
+      "credit_list_entry": "Galarian Corsola",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "crabominable-mega",
+      "repo_folder": "v2/crabominable-mega",
+      "dropbox_file": "Mega Evolution/740-Mega.png",
+      "credit_list_entry": "Mega Crabominable",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "darkrai-mega",
+      "repo_folder": "v2/darkrai-mega",
+      "dropbox_file": "Mega Evolution/491-Mega.png",
+      "credit_list_entry": "Mega Darkrai",
+      "battle_sprite_credits": "Alxndre~◇ (front, QC), Vent (back, QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "delphox-mega",
+      "repo_folder": "v2/delphox-mega",
+      "dropbox_file": "Mega Evolution/655-Mega.png",
+      "credit_list_entry": "Mega Delphox",
+      "battle_sprite_credits": "Axel_CodeInfinity (front), Lykeron (back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "dialga-origin",
+      "repo_folder": "v2/dialga-origin",
+      "dropbox_file": "Generation I-VI/483-Origin.png",
+      "credit_list_entry": "Origin Dialga",
+      "battle_sprite_credits": "leParagon (front, QC back), Vent (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "dracovish",
+      "repo_folder": "v2/dracovish",
+      "dropbox_file": "Generation VIII/882.png",
+      "credit_list_entry": "Dracovish",
+      "battle_sprite_credits": "leParagon, Z-nogyroP",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "dragalge-mega",
+      "repo_folder": "v2/dragalge-mega",
+      "dropbox_file": "Mega Evolution/691-Mega.png",
+      "credit_list_entry": "Mega Dragalge",
+      "battle_sprite_credits": "Alxndre~◇",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "drampa-mega",
+      "repo_folder": "v2/drampa-mega",
+      "dropbox_file": "Mega Evolution/780-Mega.png",
+      "credit_list_entry": "Mega Drampa",
+      "battle_sprite_credits": "Red7246 (front), Lykeron (back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "drednaw-gmax",
+      "repo_folder": "v2/drednaw-gmax",
+      "dropbox_file": "Gigantamax/834-Gmax.png",
+      "credit_list_entry": "Gigantamax Drednaw",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "duraludon",
+      "repo_folder": "v2/duraludon",
+      "dropbox_file": "Generation VIII/884.png",
+      "credit_list_entry": "Duraludon",
+      "battle_sprite_credits": "leParagon (front, back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "duraludon-gmax",
+      "repo_folder": "v2/duraludon-gmax",
+      "dropbox_file": "Gigantamax/884-Gmax.png",
+      "credit_list_entry": "Gigantamax Duraludon",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "emboar-mega",
+      "repo_folder": "v2/emboar-mega",
+      "dropbox_file": "Mega Evolution/500-Mega.png",
+      "credit_list_entry": "Mega Emboar",
+      "battle_sprite_credits": "leParagon (front, QC), Lykeron (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "falinks-mega",
+      "repo_folder": "v2/falinks-mega",
+      "dropbox_file": "Mega Evolution/870-Mega.png",
+      "credit_list_entry": "Mega Falinks",
+      "battle_sprite_credits": "Axel_CodeInfinity (front, back), Alxndre~◇, Vent (QC)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "feraligatr-mega",
+      "repo_folder": "v2/feraligatr-mega",
+      "dropbox_file": "Mega Evolution/160-Mega.png",
+      "credit_list_entry": "Mega Feraligatr",
+      "battle_sprite_credits": "Axel_CodeInfinity (front, back), Lykeron, Alxndre~◇, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "flapple-gmax",
+      "repo_folder": "v2/flapple-gmax",
+      "dropbox_file": "Gigantamax/841-Gmax.png",
+      "credit_list_entry": "Gigantamax Flapple",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "floette-eternal-mega",
+      "repo_folder": "v2/floette-eternal-mega",
+      "dropbox_file": "Mega Evolution/670-Mega.png",
+      "credit_list_entry": "Mega Floette",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "garbodor-gmax",
+      "repo_folder": "v2/garbodor-gmax",
+      "dropbox_file": "Gigantamax/569-Gmax.png",
+      "credit_list_entry": "Gigantamax Garbodor",
+      "battle_sprite_credits": "leParagon, Chaos Rush (front), leParagon, Chaos Rush, MrDollSteak (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "gholdengo",
+      "repo_folder": "v2/gholdengo",
+      "dropbox_file": "Generation IX/1000.png",
+      "credit_list_entry": "Gholdengo",
+      "battle_sprite_credits": "Z-nogyroP",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "glimmora-mega",
+      "repo_folder": "v2/glimmora-mega",
+      "dropbox_file": "Mega Evolution/970-Mega.png",
+      "credit_list_entry": "Mega Glimmora",
+      "battle_sprite_credits": "KingOfThe-X-Roads (front, back), Vent (resize), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "golisopod",
+      "repo_folder": "v2/golisopod",
+      "dropbox_file": "Generation VII/768.png",
+      "credit_list_entry": "Golisopod",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "back.png, backshiny.png"
+    },
+    {
+      "pokemon": "gouging-fire",
+      "repo_folder": "v2/gouging-fire",
+      "dropbox_file": "Generation IX/1020.png",
+      "credit_list_entry": "Gouging Fire",
+      "battle_sprite_credits": "Alxndre~◇ (front), Lykeron (back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "grafaiai",
+      "repo_folder": "v2/grafaiai",
+      "dropbox_file": "Generation IX/945.png",
+      "credit_list_entry": "Grafaiai",
+      "battle_sprite_credits": "Red7246, Z-nogyroP, leParagon (QC)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "greninja-ash",
+      "repo_folder": "v2/greninja-ash",
+      "dropbox_file": "Generation I-VI/658-1.png",
+      "credit_list_entry": "Ash-Greninja",
+      "battle_sprite_credits": "N-Kin, Webobo, thedarkdragon11, capylus, MrDollSteak, leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "greninja-mega",
+      "repo_folder": "v2/greninja-mega",
+      "dropbox_file": "Mega Evolution/658-Mega.png",
+      "credit_list_entry": "Mega Greninja",
+      "battle_sprite_credits": "Axel_CodeInfinity (front), Vent (back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "hawlucha-mega",
+      "repo_folder": "v2/hawlucha-mega",
+      "dropbox_file": "Mega Evolution/701-Mega.png",
+      "credit_list_entry": "Mega Hawlucha",
+      "battle_sprite_credits": "Red7246 (front), Lykeron (back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "houndstone",
+      "repo_folder": "v2/houndstone",
+      "dropbox_file": "Generation IX/972.png",
+      "credit_list_entry": "Houndstone",
+      "battle_sprite_credits": "Zerudez (front), Z-nogyroP (front resize, back)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "hydrapple",
+      "repo_folder": "v2/hydrapple",
+      "dropbox_file": "Generation IX/1019.png",
+      "credit_list_entry": "Hydrapple",
+      "battle_sprite_credits": "Axel_CodeInfinity (front), Lykeron (back, QC), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-bundle",
+      "repo_folder": "v2/iron-bundle",
+      "dropbox_file": "Generation IX/991.png",
+      "credit_list_entry": "Iron Bundle",
+      "battle_sprite_credits": "Alxndre~◇, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-crown",
+      "repo_folder": "v2/iron-crown",
+      "dropbox_file": "Generation IX/1023.png",
+      "credit_list_entry": "Iron Crown",
+      "battle_sprite_credits": "Alxndre~◇ (front), Lykeron (back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-jugulis",
+      "repo_folder": "v2/iron-jugulis",
+      "dropbox_file": "Generation IX/993.png",
+      "credit_list_entry": "Iron Jugulis",
+      "battle_sprite_credits": "Alxndre~◇, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-leaves",
+      "repo_folder": "v2/iron-leaves",
+      "dropbox_file": "Generation IX/1010.png",
+      "credit_list_entry": "Iron Leaves",
+      "battle_sprite_credits": "Alxndre~◇, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-moth",
+      "repo_folder": "v2/iron-moth",
+      "dropbox_file": "Generation IX/994.png",
+      "credit_list_entry": "Iron Moth",
+      "battle_sprite_credits": "SageDeoxys, Alxndre~◇ (front), leParagon (back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-thorns",
+      "repo_folder": "v2/iron-thorns",
+      "dropbox_file": "Generation IX/995.png",
+      "credit_list_entry": "Iron Thorns",
+      "battle_sprite_credits": "Alxndre~◇ , leParagon (QC front), Z-nogyroP (QC back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "iron-treads",
+      "repo_folder": "v2/iron-treads",
+      "dropbox_file": "Generation IX/990.png",
+      "credit_list_entry": "Iron Treads",
+      "battle_sprite_credits": "Alxndre~◇, leParagon (QC front)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "kingambit",
+      "repo_folder": "v2/kingambit",
+      "dropbox_file": "Generation IX/983.png",
+      "credit_list_entry": "Kingambit",
+      "battle_sprite_credits": "Red7246, Alxndre~◇ (QC front), leParagon (QC front and back)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "kingler-gmax",
+      "repo_folder": "v2/kingler-gmax",
+      "dropbox_file": "Gigantamax/099-Gmax.png",
+      "credit_list_entry": "Gigantamax Kingler",
+      "battle_sprite_credits": "Chaos Rush, leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "kleavor",
+      "repo_folder": "v2/kleavor",
+      "dropbox_file": "Generation VIII/900.png",
+      "credit_list_entry": "Kleavor",
+      "battle_sprite_credits": "Red7246 (front), Vent (back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "back.png, backshiny.png"
+    },
+    {
+      "pokemon": "koraidon",
+      "repo_folder": "v2/koraidon",
+      "dropbox_file": "Generation IX/1007.png",
+      "credit_list_entry": "Koraidon (Apex Build)",
+      "battle_sprite_credits": "leParagon (front), Lennybitao (back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "lapras-gmax",
+      "repo_folder": "v2/lapras-gmax",
+      "dropbox_file": "Gigantamax/131-Gmax.png",
+      "credit_list_entry": "Gigantamax Lapras",
+      "battle_sprite_credits": "Chaos Rush, leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "lucario-mega-z",
+      "repo_folder": "v2/lucario-mega-z",
+      "dropbox_file": "Mega Evolution/448-ZMega.png",
+      "credit_list_entry": "Mega Lucario Z",
+      "battle_sprite_credits": "Red7246 (front), Vent (back), Lykeron (QC back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "machamp-gmax",
+      "repo_folder": "v2/machamp-gmax",
+      "dropbox_file": "Gigantamax/068-Gmax.png",
+      "credit_list_entry": "Gigantamax Machamp",
+      "battle_sprite_credits": "Chaos Rush, leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "magearna-mega",
+      "repo_folder": "v2/magearna-mega",
+      "dropbox_file": "Mega Evolution/801-Mega.png",
+      "credit_list_entry": "Mega Magearna (Normal)",
+      "battle_sprite_credits": "Vent (front, back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "magearna-original-mega",
+      "repo_folder": "v2/magearna-original-mega",
+      "dropbox_file": "Mega Evolution/801-1Mega.png",
+      "credit_list_entry": "Mega Magearna (Original)",
+      "battle_sprite_credits": "Vent (front, back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "maushold",
+      "repo_folder": "v2/maushold",
+      "dropbox_file": "Generation IX/925-1.png",
+      "credit_list_entry": "Maushold (Family of Four)",
+      "battle_sprite_credits": "Z-nogyroP",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "meganium-mega",
+      "repo_folder": "v2/meganium-mega",
+      "dropbox_file": "Mega Evolution/154-Mega.png",
+      "credit_list_entry": "Mega Meganium",
+      "battle_sprite_credits": "Red7246 (front, back), leParagon (front, QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-blue",
+      "repo_folder": "v2/minior-blue",
+      "dropbox_file": "Generation VII/774-5.png",
+      "credit_list_entry": "Minior (Blue)",
+      "battle_sprite_credits": "leParagon (front and back), HM-A Technologies (recolor)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-green",
+      "repo_folder": "v2/minior-green",
+      "dropbox_file": "Generation VII/774-4.png",
+      "credit_list_entry": "Minior (Green)",
+      "battle_sprite_credits": "leParagon (front and back), HM-A Technologies (recolor)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-indigo",
+      "repo_folder": "v2/minior-indigo",
+      "dropbox_file": "Generation VII/774-6.png",
+      "credit_list_entry": "Minior (Indigo)",
+      "battle_sprite_credits": "leParagon (front and back), HM-A Technologies (recolor)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-meteor",
+      "repo_folder": "v2/minior-meteor",
+      "dropbox_file": "Generation VII/774.png",
+      "credit_list_entry": "Minior (Meteor)",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-orange",
+      "repo_folder": "v2/minior-orange",
+      "dropbox_file": "Generation VII/774-2.png",
+      "credit_list_entry": "Minior (Orange)",
+      "battle_sprite_credits": "leParagon (front and back), HM-A Technologies (recolor)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-violet",
+      "repo_folder": "v2/minior-violet",
+      "dropbox_file": "Generation VII/774-7.png",
+      "credit_list_entry": "Minior (Violet)",
+      "battle_sprite_credits": "leParagon (front and back), HM-A Technologies (recolor)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "minior-yellow",
+      "repo_folder": "v2/minior-yellow",
+      "dropbox_file": "Generation VII/774-3.png",
+      "credit_list_entry": "Minior (Yellow)",
+      "battle_sprite_credits": "leParagon (front and back), HM-A Technologies (recolor)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "morelull",
+      "repo_folder": "v2/morelull",
+      "dropbox_file": "Generation VII/755.png",
+      "credit_list_entry": "Morelull",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "orbeetle-gmax",
+      "repo_folder": "v2/orbeetle-gmax",
+      "dropbox_file": "Gigantamax/826-Gmax.png",
+      "credit_list_entry": "Gigantamax Orbeetle",
+      "battle_sprite_credits": "KingOfThe-X-Roads (front), leParagon (back), Z-nogyroP (front, back)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "pawmo",
+      "repo_folder": "v2/pawmo",
+      "dropbox_file": "Generation IX/922.png",
+      "credit_list_entry": "Pawmo",
+      "battle_sprite_credits": "Vent, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "pikachu-belle",
+      "repo_folder": "v2/pikachu-belle",
+      "dropbox_file": "Pikachu Variants/025-C5.png",
+      "credit_list_entry": "Pikachu Belle",
+      "battle_sprite_credits": "Chaos Rush, leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "pikachu-pop-star",
+      "repo_folder": "v2/pikachu-pop-star",
+      "dropbox_file": "Pikachu Variants/025-C3.png",
+      "credit_list_entry": "Pikachu Pop Star",
+      "battle_sprite_credits": "Chaos Rush, leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "pyroar-mega",
+      "repo_folder": "v2/pyroar-mega",
+      "dropbox_file": "Mega Evolution/668-Mega.png",
+      "credit_list_entry": "Mega Pyroar",
+      "battle_sprite_credits": "Alxndre~◇",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "quaquaval",
+      "repo_folder": "v2/quaquaval",
+      "dropbox_file": "Generation IX/914.png",
+      "credit_list_entry": "Quaquaval",
+      "battle_sprite_credits": "Red7246 (front), Alxndre~◇, leParagon (back, QC front)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "raging-bolt",
+      "repo_folder": "v2/raging-bolt",
+      "dropbox_file": "Generation IX/1021.png",
+      "credit_list_entry": "Raging Bolt",
+      "battle_sprite_credits": "Alxndre~◇, leParagon (QC back)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "raichu-mega-y",
+      "repo_folder": "v2/raichu-mega-y",
+      "dropbox_file": "Mega Evolution/026-YMega.png",
+      "credit_list_entry": "Mega Raichu Y",
+      "battle_sprite_credits": "Red7246 (front), leParagon (back, QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "salandit",
+      "repo_folder": "v2/salandit",
+      "dropbox_file": "Generation VII/757.png",
+      "credit_list_entry": "Salandit",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "sandaconda-gmax",
+      "repo_folder": "v2/sandaconda-gmax",
+      "dropbox_file": "Gigantamax/844-Gmax.png",
+      "credit_list_entry": "Gigantamax Sandaconda",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "sandy-shocks",
+      "repo_folder": "v2/sandy-shocks",
+      "dropbox_file": "Generation IX/989.png",
+      "credit_list_entry": "Sandy Shocks",
+      "battle_sprite_credits": "Alxndre~◇, Z-nogyroP (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "scolipede-mega",
+      "repo_folder": "v2/scolipede-mega",
+      "dropbox_file": "Mega Evolution/545-Mega.png",
+      "credit_list_entry": "Mega Scolipede",
+      "battle_sprite_credits": "Axel_CodeInfinity (front, back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "scovillain-mega",
+      "repo_folder": "v2/scovillain-mega",
+      "dropbox_file": "Mega Evolution/952-Mega.png",
+      "credit_list_entry": "Mega Scovillain",
+      "battle_sprite_credits": "Red7246 (front, back), leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "scream-tail",
+      "repo_folder": "v2/scream-tail",
+      "dropbox_file": "Generation IX/985.png",
+      "credit_list_entry": "Scream Tail",
+      "battle_sprite_credits": "KingOfThe-X-Roads (front), leParagon (back, QC front)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "sirfetchd",
+      "repo_folder": "v2/sirfetchd",
+      "dropbox_file": "Generation VIII/865.png",
+      "credit_list_entry": "Sirfetch'd",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "skarmory-mega",
+      "repo_folder": "v2/skarmory-mega",
+      "dropbox_file": "Mega Evolution/227-Mega.png",
+      "credit_list_entry": "Mega Skarmory",
+      "battle_sprite_credits": "Alxndre~◇",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "skeledirge",
+      "repo_folder": "v2/skeledirge",
+      "dropbox_file": "Generation IX/911.png",
+      "credit_list_entry": "Skeledirge",
+      "battle_sprite_credits": "Red7246, leParagon, Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "snorlax-gmax",
+      "repo_folder": "v2/snorlax-gmax",
+      "dropbox_file": "Gigantamax/143-Gmax.png",
+      "credit_list_entry": "Gigantamax Snorlax",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "sprigatito",
+      "repo_folder": "v2/sprigatito",
+      "dropbox_file": "Generation IX/906.png",
+      "credit_list_entry": "Sprigatito",
+      "battle_sprite_credits": "Red7246, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "tatsugiri",
+      "repo_folder": "v2/tatsugiri",
+      "dropbox_file": "Generation IX/978.png",
+      "credit_list_entry": "Tatsugiri (Curly)",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "back.png, backshiny.png"
+    },
+    {
+      "pokemon": "tauros-paldea",
+      "repo_folder": "v2/tauros-paldea",
+      "dropbox_file": "Paldean Forms/028-Paldea.png",
+      "credit_list_entry": "Paldean Tauros (Combat Breed)",
+      "battle_sprite_credits": "Alxndre~◇, Z-nogyroP, Vent",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "tauros-paldea-aqua",
+      "repo_folder": "v2/tauros-paldea-aqua",
+      "dropbox_file": "Paldean Forms/028-PaldeaAqua.png",
+      "credit_list_entry": "Paldean Tauros (Aqua Breed)",
+      "battle_sprite_credits": "Alxndre~◇, Z-nogyroP, Vent",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "toxtricity-gmax",
+      "repo_folder": "v2/toxtricity-gmax",
+      "dropbox_file": "Gigantamax/849-Gmax.png",
+      "credit_list_entry": "Gigantamax Toxtricity",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "ursaluna",
+      "repo_folder": "v2/ursaluna",
+      "dropbox_file": "Generation VIII/901.png",
+      "credit_list_entry": "Ursaluna (Normal)",
+      "battle_sprite_credits": "Red7246 (front), Vent (back), leParagon (QC), Alxndre~◇ (QC front)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "ursaluna-bloodmoon",
+      "repo_folder": "v2/ursaluna-bloodmoon",
+      "dropbox_file": "Generation VIII/901-1.png",
+      "credit_list_entry": "Ursaluna (Bloodmoon)",
+      "battle_sprite_credits": "Alxndre~◇, leParagon (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "urshifu",
+      "repo_folder": "v2/urshifu",
+      "dropbox_file": "Generation VIII/892.png",
+      "credit_list_entry": "Urshifu (Single Strike)",
+      "battle_sprite_credits": "leParagon (front, back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)",
+      "note": "Same sprite as urshifu-single."
+    },
+    {
+      "pokemon": "urshifu-rapid",
+      "repo_folder": "v2/urshifu-rapid",
+      "dropbox_file": "Generation VIII/892-1.png",
+      "credit_list_entry": "Urshifu (Rapid Strike)",
+      "battle_sprite_credits": "leParagon (front, back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "urshifu-single",
+      "repo_folder": "v2/urshifu-single",
+      "dropbox_file": "Generation VIII/892.png",
+      "credit_list_entry": "Urshifu (Single Strike)",
+      "battle_sprite_credits": "leParagon (front, back), Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "victreebel-mega",
+      "repo_folder": "v2/victreebel-mega",
+      "dropbox_file": "Mega Evolution/071-Mega.png",
+      "credit_list_entry": "Mega Victreebel",
+      "battle_sprite_credits": "Axel_CodeInfinity (front, back), Lykeron, Alxndre~◇ (QC)",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    },
+    {
+      "pokemon": "wimpod",
+      "repo_folder": "v2/wimpod",
+      "dropbox_file": "Generation VII/767.png",
+      "credit_list_entry": "Wimpod",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "wooper-paldea",
+      "repo_folder": "v2/wooper-paldea",
+      "dropbox_file": "Paldean Forms/194-Paldea.png",
+      "credit_list_entry": "Paldean Wooper",
+      "battle_sprite_credits": "Katten",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "wugtrio",
+      "repo_folder": "v2/wugtrio",
+      "dropbox_file": "Generation IX/961.png",
+      "credit_list_entry": "Wugtrio",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "zorua-hisui",
+      "repo_folder": "v2/zorua-hisui",
+      "dropbox_file": "Hisuian Forms/570-Hisui.png",
+      "credit_list_entry": "Hisuian Zorua",
+      "battle_sprite_credits": "KingOfThe-X-Roads (front), Vent (back), G.E.Z. (QC front), leParagon (QC back)",
+      "sprites_taken_from_dropbox": "rrleftshiny.png, rrrightshiny.png, back.png, backshiny.png"
+    },
+    {
+      "pokemon": "zygarde-mega",
+      "repo_folder": "v2/zygarde-mega",
+      "dropbox_file": "Mega Evolution/718-Mega.png",
+      "credit_list_entry": "Mega Zygarde",
+      "battle_sprite_credits": "leParagon",
+      "sprites_taken_from_dropbox": "all battle sprites (front, shiny, back, back shiny)"
+    }
+  ],
+  "artists_note": "Per-sprite credits are copied word for word from the sheet. The sheet spells Z-nogyroP as 'Z-nogryoP' on Arctibax, Bramblin and Brambleghast; the artists list counts both as Z-nogyroP."
+}
